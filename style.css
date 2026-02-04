@@ -1,0 +1,95 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  height:100vh;overflow:hidden;
+  background:radial-gradient(circle at top,#2b1055,#0b061f 70%);
+  font-family:'Poppins',sans-serif;color:white
+}
+
+/* BACKGROUND */
+.stars{
+  position:fixed;inset:0;
+  background:
+    radial-gradient(2px 2px at 20% 30%,#fff,transparent),
+    radial-gradient(1px 1px at 80% 40%,#fff,transparent),
+    radial-gradient(1.5px 1.5px at 50% 70%,#fff,transparent),
+    radial-gradient(1px 1px at 10% 80%,#fff,transparent),
+    radial-gradient(2px 2px at 90% 10%,#fff,transparent);
+  opacity:.8
+}
+
+/* HEARTS */
+.heart{
+  position:fixed;font-size:22px;opacity:.6;
+  animation:floatHeart linear infinite;pointer-events:none
+}
+@keyframes floatHeart{
+  from{transform:translateY(0)}
+  to{transform:translateY(-120vh)}
+}
+
+/* SCENES */
+.scene{
+  position:absolute;inset:0;
+  display:none;align-items:center;justify-content:center;
+  padding:40px;opacity:0;transform:scale(.96);
+  transition:.6s
+}
+.scene.active{display:flex;opacity:1;transform:scale(1)}
+
+/* CONTENT */
+.content{max-width:1100px;width:100%}
+.split{display:flex;gap:50px;align-items:center}
+.split.reverse{flex-direction:row-reverse}
+.text{flex:1;font-size:1.3rem;line-height:1.9}
+.text b{color:#ff9ecf}
+.glow{text-shadow:0 0 12px rgba(255,150,200,.45)}
+
+/* IMAGE */
+.image img{
+  width:340px;border-radius:18px;
+  box-shadow:0 0 30px rgba(255,150,200,.35);
+  cursor:pointer;transition:.3s
+}
+.image img:hover{transform:scale(1.04)}
+
+/* BUTTONS */
+.buttons{
+  margin-top:30px;opacity:0;
+  pointer-events:none;transition:.6s
+}
+.buttons.show{opacity:1;pointer-events:auto}
+button{
+  background:#ff4d8d;border:none;color:white;
+  padding:12px 28px;border-radius:30px;
+  margin-right:12px;font-size:1rem;cursor:pointer
+}
+button.ghost{background:transparent;border:1px solid rgba(255,255,255,.5)}
+.big{font-size:2.3rem}
+
+/* LOADER */
+#loader{
+  position:fixed;inset:0;
+  background:rgba(11,6,31,.85);
+  display:none;align-items:center;justify-content:center;
+  z-index:100
+}
+
+/* IMAGE MODAL */
+#imgModal{
+  position:fixed;inset:0;
+  background:rgba(0,0,0,.85);
+  display:none;align-items:center;justify-content:center;
+  z-index:200
+}
+#imgModal img{
+  max-width:90%;max-height:90%;
+  border-radius:20px
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .split{flex-direction:column;text-align:center}
+  .image img{width:85%}
+}
+
+audio{display:none}

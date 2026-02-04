@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Sanyaa 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div id="loader">loading next message…</div>
+
+<div id="imgModal" onclick="closeImg()">
+  <img id="modalImg">
+</div>
+
+<audio id="music" src="song.mp3" loop></audio>
+
+<!-- SCENE 1 -->
+<div class="scene active" id="s1">
+  <div class="content">
+    <div class="text">
+      Okay so…<br>
+      Didnt expected i'll be doing that. 🌎<br><br>
+      And tbh <b><i>Omegle</i></b> was not part of my life plan either<br>
+      (SCHME BHAI I DIDNT EVEN KNEW ABT IT) 😭
+      <div class="buttons">
+        <button onclick="nextScene(1)">Aage Dekhiye →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 2 -->
+<div class="scene" id="s2">
+  <div class="content">
+    <div class="split">
+      <div class="image">
+        <img src="img1.jpg" onclick="openImg(this)">
+      </div>
+      <div class="text">
+        Okay so…<br><br>
+        I didn’t actually meet <b>you</b> on Omegle.<br>
+        I met Divneet.<br>
+        And that too only because Harsh said <b><i>“baat kar le”</i></b> 😭<br><br>
+        And somehow…<br>
+        Harsh asked for her ID,<br>
+        And she connected me to <b>you</b> 💗<br><br>
+        Not the cleanest route.<br>
+        But definitely the best outcome.
+        <div class="buttons">
+          <button onclick="nextScene(2)">LMAO okay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 3 -->
+<div class="scene glow" id="s3">
+  <div class="content">
+    <div class="split reverse">
+      <div class="image">
+        <img src="img2.jpg" onclick="openImg(this)">
+      </div>
+      <div class="text">
+        And then something unexpected happened.<br><br>
+        We talked for <b>6 hours</b> on day one.<br>
+        No pressure. No pretending.<i> Just effortless conversation.</i><br><br>
+        It didn’t take months.<br>
+        In just <b>2–3 days</b>,<br>
+        we (atleast I) were (was if you read previous bracket) sure. 🫶<br><br>
+        Scary?<br>Maybe.<br>
+        Perfect?<br><b><i>Ofcourse.</i></b>
+        <div class="buttons">
+          <button onclick="startMusic()">Okay wow</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 4 -->
+<div class="scene glow" id="s4">
+  <div class="content">
+    <div class="text">
+      Agr abh bhi <i>Kaise Hua</i> sense nhi bna raha toh <b><i>maa chudwalo apni 4 baar...</i></b><br>
+      (pyaar wali gaali thi ye 🫶🏻)<br><br>
+      But bhai sch m yaar, ye wala connection toh<br>
+      bhenchod pta nhi kese hi bn gya 😭<br><br>
+      It just happened bro<br>
+      (oh sorry <b><i>babyy).</i></b>
+      <div class="buttons">
+        <button onclick="nextScene(4)">Continue</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 5 -->
+<div class="scene glow" id="s5">
+  <div class="content big">
+    <div class="text">
+      Toh mtlb , next Connection ki or chlte hue abh<br>
+      <b><i>i just wanna ask you ....</i></b>
+      <div class="buttons">
+        <button onclick="nextScene(5)">Continue →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 6 -->
+<div class="scene glow" id="s6">
+  <div class="content big">
+    Will you be my <b><i>Valentine's?</i></b> 💖
+    <div class="buttons show">
+      <button onclick="yes()">Yes 🧿</button>
+      <button class="ghost" onclick="no()">No 😒</button>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 7 -->
+<div class="scene glow" id="s7">
+  <div class="content">
+    <div class="split">
+      <div class="image">
+        <img src="img3.jpg" onclick="openImg(this)">
+      </div>
+      <div class="text">
+        Ofcourse 🫶🏻💗<br><br>
+        Happy Valentine’s, Sanyaa 💘<br><br>
+        With love — Parth 🫶🏻
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SCENE 8 -->
+<div class="scene glow" id="s8">
+  <div class="content big">
+    theeke ji , rh gyi hogi hum me hi kuch kmi<br><br>
+    — Parth 🙂
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
